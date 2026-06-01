@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="pizzazo/pizzazo.csproj" />
+  </Folder>
+  <Folder Name="/test/">
+    <Project Path="pizzazo.Tests.Unit/pizzazo.Tests.Unit.csproj" Id="a3a244e5-190f-4197-a379-6b039dae48ef" />
+  </Folder>
+</Solution>
